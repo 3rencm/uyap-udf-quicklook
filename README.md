@@ -38,22 +38,6 @@ Artık Finder'da bir `.udf` dosyasını seçtiğinizde önizleme panelinde belge
 
 ---
 
-## Ekran görüntüleri
-
-**Finder önizleme paneli** (dar panelde belge metni kaydırılabilir, özet kartı otomatik gizlenir):
-
-![Finder önizleme paneli](docs/screenshots/01-finder-onizleme-paneli.png)
-
-**Hızlı önizleme penceresi** (<kbd>Space</kbd>) — özet kartı ve belgenin tamamı görünür:
-
-![Hızlı önizleme](docs/screenshots/02-hizli-onizleme.png)
-
-**İmzasız belge** durumunda rozet "İmzasız" olarak görünür:
-
-![İmzasız belge](docs/screenshots/04-imzasiz-belge.png)
-
----
-
 ## Sınırlar ve notlar
 
 - UYAP Doküman Editörü kurulu değilse önizleme tetiklenmez.

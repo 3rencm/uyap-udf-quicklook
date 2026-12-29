@@ -18,3 +18,6 @@ Packages/
 
 # Dağıtım paketi (Release'e ayrıca yüklenir)
 *.zip
+
+# Ekran görüntüleri (yerelde üretilir, depoya eklenmez)
+docs/screenshots/

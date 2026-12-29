@@ -28,16 +28,11 @@ echo "==> Paket hazırlanıyor"
 cp -R "$PROJECT_DIR/build/$APP_NAME" "$STAGE/"
 cp "$PROJECT_DIR/README.md" "$STAGE/README.md"
 cp "$PROJECT_DIR/docs/KURULUM.txt" "$STAGE/KURULUM.txt"
-# README'deki ekran görüntüleri bağlantıları zip içinde de çalışsın diye
-# ekran görüntüleri de aynı yol yapısıyla pakete eklenir
-# (gizlilik için bulanıklaştırılmış halleri).
-mkdir -p "$STAGE/docs"
-cp -R "$PROJECT_DIR/docs/screenshots" "$STAGE/docs/screenshots"
 
 echo "==> Zip oluşturuluyor: $OUT"
 rm -f "$OUT"
 cd "$STAGE"
-zip -r -X -9 "$OUT" "$APP_NAME" README.md KURULUM.txt docs > /dev/null
+zip -r -X -9 "$OUT" "$APP_NAME" README.md KURULUM.txt > /dev/null
 
 echo
 echo "Tamamlandı: $OUT"

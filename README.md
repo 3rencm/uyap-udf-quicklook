@@ -1,3 +1,19 @@
+> [!WARNING]
+> **Bu proje ARŞİVLENMİŞTİR ve artık geliştirilmemektedir.**
+>
+> UYAP UDF Önizleme'nin geliştirilmesine son verilmiştir. Bundan sonra
+> **yeni özellik eklenmeyecek**, **hata düzeltilmeyecek** ve **güvenlik
+> güncellemesi yayımlanmayacaktır.**
+>
+> **Projeye destek verilmemektedir.** Bir sorun bildirebilir veya soru
+> sorabilirsiniz; ancak yanıt, inceleme ve çözüm garantisi verilmez. Açık
+> kaynak topluluğu da bu projeye bakmaktadır.
+>
+> Yeni macOS sürümlerinde eklentinin çalışmama ihtimali yüksektir. Mevcut
+> sürümü kendi riskinizle kullanmaya devam edebilirsiniz.
+>
+> *Arşivlenme tarihi: 30 Aralık 2026*
+
 # UYAP UDF Önizleme
 
 macOS Finder'da **UYAP Doküman Editörü** ile üretilen `.udf` belgelerinin önizleme
